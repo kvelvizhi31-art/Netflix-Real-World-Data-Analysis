@@ -1,0 +1,26 @@
+
+NETFLIX MOVIES AND TV SHOWS - DATA ANALYSIS REPORT
+
+1. Total titles analysed: 8807
+2. Total movies: 6131
+3. Total TV shows: 2676
+4. Earliest release year: 1925
+5. Latest release year: 2021
+6. Country with the most titles: United States
+7. Most common genre: International Movies
+
+KEY FINDINGS:
+- The dataset contains both movies and TV shows.
+- Movies and TV shows were compared.
+- Release year patterns were analysed.
+- Top contributing countries were identified.
+- Popular genres and content ratings were explored.
+- Movie duration distribution was analysed.
+
+CONCLUSION:
+This exploratory data analysis provides insights into
+Netflix's content catalogue, including content types,
+release patterns, countries, genres and ratings.
+
+Note: This dataset describes the content catalogue,
+not actual viewer numbers or streaming popularity.
